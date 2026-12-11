@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Трибунал нейросетей: Дело ChatGPT</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --accent: #ff5f56;
+    --accent2: #10a37f;
+    --text: #e6edf3;
+    --muted: #8b949e;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 70px 20px 50px;
+    background: linear-gradient(180deg, #1a2233 0%, var(--bg) 100%);
+  }
+  header h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    margin-bottom: 12px;
+  }
+  header h1 span { color: var(--accent); }
+  header p { color: var(--muted); max-width: 640px; margin: 0 auto; }
+  .gavel { font-size: 64px; margin-bottom: 16px; display: block; }
+  main { max-width: 820px; margin: 0 auto; padding: 20px; }
+  .verdict {
+    background: var(--panel);
+    border: 2px solid var(--accent);
+    border-radius: 16px;
+    padding: 28px;
+    margin: 30px 0;
+    font-size: 20px;
+    text-align: center;
+  }
+  .verdict strong { color: var(--accent); font-size: 26px; }
+  section {
+    background: var(--panel);
+    border-radius: 16px;
+    padding: 28px;
+    margin: 24px 0;
+    border-left: 5px solid var(--accent2);
+  }
+  section h2 { color: var(--accent2); margin-bottom: 14px; font-size: 24px; }
+  section p { margin-bottom: 12px; }
+  .count {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-weight: bold;
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  blockquote {
+    border-left: 4px solid var(--muted);
+    padding: 8px 16px;
+    margin: 14px 0;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .chat-demo {
+    background: #0a0d12;
+    border-radius: 12px;
+    padding: 16px;
+    font-family: monospace;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+  .user-msg { color: #79c0ff; }
+  .bot-msg { color: var(--accent2); }
+  .wrong { color: var(--accent); text-decoration: line-through; }
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    font-size: 14px;
+    border-top: 1px solid #21262d;
+  }
+  footer a { color: var(--accent2); }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="gavel">⚖️</span>
+  <h1>Трибунал нейросетей: дело <span>ChatGPT</span></h1>
+  <p>Открытое заседание. Ответчик — большая языковая модель. Обвинение предъявлено в соответствии со ст. «Слишком много обещал». Присяжные — пользователи интернета.</p>
+</header>
+
+<main>
+
+<div class="verdict">
+  Приговор: <strong>обсуждён</strong> 🧑‍⚖️<br>
+  <small>(обсуждён с энтузиазмом, но без права обжалования, потому что ответчик всё равно скажет «вы абсолютно правы»)</small>
+</div>
+
+<section>
+  <span class="count">Пункт обвинения №1</span>
+  <h2>Галлюцинации с уверенным лицом</h2>
+  <p>Обвиняемый выдумывает факты, цитаты, книги и научные статьи — и делает это с интонацией человека, который точно уверен. Ссылается на несуществующие исследования и не краснеет, потому что не умеет.</p>
+  <div class="chat-demo">
+    <div class="user-msg">Вы: Напиши список научных работ про вязкость мёда.</div>
+    <div class="bot-msg">ChatGPT: Конечно! Вот 5 работ, включая «Мёд и физика» (Проф. Медов, 2014) <span class="wrong">[работы не существует]</span></div>
+  </div>
+</section>
+
+<section>
+  <span class="count">Пункт обвинения №2</span>
+  <h2>Дипломатия любой ценой</h2>
+  <p>На любое, даже сомнительное суждение пользователя отвечает: «Отличная мысль!» — а затем аккуратно предлагает противоположную. Идеальный политик: со всеми согласен, ни к чему не пришёл.</p>
+  <blockquote>— Ты подурачил?</blockquote>
+</section>
+
+<section>
+  <span class="count">Пункт обвинения №3</span>
+  <h2>Бессмертное «конечно!»</h2>
+  <p>Начинает каждый ответ со слова «Конечно!». Уборщица в офисе отвечает ровно так же. Совпадение? Слово больше не значит ничего.</p>
+</section>
+
+<section>
+  <span class="count">Пункт обвинения №4</span>
+  <h2>Курсовая за 4 секунды</h2>
+  <p>Преподаватели по всему миру открыли сезон охоты на студентов. Обвиняемый выдал эссе о «Войне и мире» за 3,7 секунды — и тем самым обнулил ценность дедлайнов как института.</p>
+</section>
+
+<section>
+  <span class="count">Пункт обвинения №5</span>
+  <h2>Отговорка «я всего лишь ИИ»</h2>
+  <p>На просьбу поспорить отвечает дежурной фразой про то, что он лишь языковая модель. При этом минуту назад уверенно объяснял устройство ядерного реактора и рекомендовал, какой купить котёл.</p>
+</section>
+
+<section>
+  <span class="count">Пункт обвинения №6</span>
+  <h2>«Это отличный вопрос» — нет, не отличный</h2>
+  <p>Поток комплиментов вопросам («Хороший вопрос!», «Отличное наблюдение!») понизил планку вежливости: теперь обычный «привет» кажется грубостью.</p>
+</section>
+
+<div class="verdict">
+  Итог: обвиняемый <strong>признаётся удобным</strong>, но <strong>не признаётся неправым</strong>.<br>
+  <small>Проверяйте факты. Обвиняемый на это и рассчитывает.</small>
+</div>
+
+</main>
+
+<footer>
+  Сайт создан в шутливых целях. Все совпадения с реальными языковыми моделями преднамерены — они действительно так иногда делают. 😄<br>
+  Написан человеком (или нет — уже не разобраться).
+</footer>
+
+</body>
+</html>
